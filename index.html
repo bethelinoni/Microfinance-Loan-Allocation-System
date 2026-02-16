@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loan Allocation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+<div class="container">
+
+  <h1>Microfinance Loan Allocation System</h1>
+
+  <!-- TOTAL BUDGET -->
+  <label>Total Loan Budget (₦)</label>
+  <input type="number" id="budgetInput" placeholder="Enter total budget">
+
+  <h2>Add Applicant</h2>
+
+  <!-- NAME -->
+  <input type="text" id="name" placeholder="Applicant Name">
+
+  <!-- CREDIT HISTORY -->
+  <label>Credit History</label>
+  <select id="credit">
+    <option value="">Select</option>
+    <option value="10">Good(670-739)</option>
+    <option value="5">Average(580-669)</option>
+    <option value="2">Poor(300-579)</option>
+  </select>
+
+  <!-- COMMUNITY IMPACT -->
+  <label>Community Impact</label>
+  <select id="impact">
+    <option value="">Select</option>
+    <option value="10">High</option>
+    <option value="5">Medium</option>
+    <option value="2">Low</option>
+  </select>
+
+  <!-- BUSINESS STABILITY -->
+  <label>Business Stability</label>
+  <select id="stability">
+    <option value="">Select</option>
+    <option value="10">≥ 5 years</option>
+    <option value="6">2 – 4 years</option>
+    <option value="3">< 2 years</option>
+  </select>
+
+  <!-- LOAN SIZE -->
+  <label>Loan Amount Rationality</label>
+  <select id="loanSizeScore">
+    <option value="">Select</option>
+    <option value="10">≤ Average Allowed</option>
+    <option value="5">Slightly Above</option>
+    <option value="2">Too High</option>
+  </select>
+
+  <!-- LOAN AMOUNT -->
+  <input type="number" id="amount" placeholder="Loan Amount Requested">
+
+  <button id="addBtn">Add Applicant</button>
+
+  <h3>Applicants Entered</h3>
+  <ul id="applicantList"></ul>
+
+  <button id="runBtn">Run Allocation</button>
+
+  <h2>Results</h2>
+
+  <div class="resultsContainer">
+
+      <div class="resultsBox">
+         <div id="approved"></div>
+      </div>
+
+      <div class="resultsBox">
+         <div id="rejected"></div>
+      </div>
+ 
+  </div>
+ 
+  <div id="remaining"></div>
+
+</div> 
+
+<script src="script.js"></script>
+
+</body>
+</html>  
